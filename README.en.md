@@ -15,7 +15,7 @@
   English | <a href="README.md">简体中文</a>
 </p>
 
-<p align="center">If this project is useful to you, please consider giving it a <a href="https://github.com/XingTuLink/Zebby">Star</a>.</p>
+<p align="center">If this project is useful to you, please consider giving it a <a href="https://atomgit.com/XingTuLink/Zebby">Star</a>.</p>
 
 ## What is Zebby
 
@@ -223,7 +223,9 @@ Keep changes focused and explain the motivation and impact in the PR description
 
 ## Support the project
 
-If Zebby helps you, please consider giving it a Star on GitHub: [XingTuLink/Zebby](https://github.com/XingTuLink/Zebby).
+If Zebby helps you, please consider giving it a Star on AtomGit: [XingTuLink/Zebby](https://atomgit.com/XingTuLink/Zebby).
+
+Mirrors: AtomGit is the primary repository; the GitHub mirror is [XingTuLink/Zebby](https://github.com/XingTuLink/Zebby).
 
 ## License
 

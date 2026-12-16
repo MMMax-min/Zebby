@@ -11,9 +11,13 @@
   <img alt="Version" src="https://img.shields.io/badge/version-0.6.2-green.svg">
 </p>
 
+<p align="center">
+  <a href="https://atomgit.com/XingTuLink/Zebby"><img alt="AtomGit G-Star" src="https://atomgit.com/XingTuLink/Zebby/star/new_badge.svg"></a>
+</p>
+
 <p align="center">简体中文 | <a href="README.en.md">English</a></p>
 
-<p align="center">如果这个项目对你有用，欢迎点个 <a href="https://github.com/XingTuLink/Zebby">Star</a> 支持一下。</p>
+<p align="center">如果这个项目对你有用，欢迎点个 <a href="https://atomgit.com/XingTuLink/Zebby">Star</a> 支持一下。</p>
 
 ## 这是什么
 
@@ -221,7 +225,9 @@ pnpm test
 
 ## 支持项目
 
-如果 Zebby 对你有帮助，欢迎在 GitHub 点个 Star：[XingTuLink/Zebby](https://github.com/XingTuLink/Zebby)。Star 不会改变功能，但能让更多人看到它。
+如果 Zebby 对你有帮助，欢迎在 AtomGit 点个 Star：[XingTuLink/Zebby](https://atomgit.com/XingTuLink/Zebby)。Star 不会改变功能，但能让更多人看到它。
+
+代码镜像：AtomGit 为主仓，GitHub 镜像为 [XingTuLink/Zebby](https://github.com/XingTuLink/Zebby)。
 
 ## 许可证
 
